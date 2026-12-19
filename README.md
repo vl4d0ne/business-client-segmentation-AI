@@ -53,7 +53,7 @@ Aplicatia permite introducerea unui vector nou, vizualizarea segmentelor in spat
 ## Testare
 
 ```bash
-python -m unittest discover -s tests -v
+python app.py
 ```
 
 Proiectul include 12 teste automate pentru modelul matematic si serverul local.
@@ -73,7 +73,6 @@ Proiectul include 12 teste automate pentru modelul matematic si serverul local.
 - `index.html` - interfata aplicatiei.
 - `companies.csv` - setul de date sintetice.
 - `requirements.txt` - dependentele proiectului.
-- `tests/` - testele automate.
 
 ## Limitari
 
